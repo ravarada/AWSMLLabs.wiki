@@ -174,7 +174,7 @@ Locate your notebook instance. Wait until it is in service. Once it is in servic
 
 4.2. You will now see a folder structure that align with the Github sample structure. In here you will have Jupyter notebooks that you can use for labs and sample code.
 
-![Jupyter environment](https://github.com/ravarada/AWSMLLabs/blob/master/images/Jupyterlab.png)
+![Jupyter environment](https://github.com/ravarada/AWSMLLabs/blob/master/images/Jupyterlab1.png)
 
 For our labs we will be running Python 3. If prompted, you can select any of the conda_*_36 kernels unless stated otherwise.
 
