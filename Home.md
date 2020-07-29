@@ -1,4 +1,4 @@
-# AWS-AIML-examples
+# AWSMLLabs
 
 
 ***
@@ -183,7 +183,7 @@ For our labs we will be running Python 3. If prompted, you can select any of the
 4.3 (Optional): Navigate to a sample notebook. 
 
 
-You can use this one as a sample: AWS-AIML-examples/deep-neuralnet-introduction/basic-deep-neural-net-pima-diabetes-prediction.ipynb
+You can use this one as a sample: AWSMLLabs/deep-neuralnet-introduction/basic-deep-neural-net-pima-diabetes-prediction.ipynb
 
 If prompted choose the following kernel: conda_tensorflow_36
 
