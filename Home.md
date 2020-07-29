@@ -85,7 +85,7 @@ Git repositories:
 * Choose "Clone a public Git repository to this notebook only"
 * Git repository URL: https://github.com/ravarada/AWSMLLabs.git
 
-[[https://github.com/ravarada/AWSMLLabs/blob/master/images/create-notebook-instance-git-repo-config.png]]
+[[https://github.com/ravarada/AWSMLLabs/blob/master/images/gitrepo.png]]
 
 ***
 
