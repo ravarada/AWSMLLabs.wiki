@@ -11,60 +11,37 @@ You need an AWS account for these labs, and depending on the lab you also need a
 
 ***
 
-
-## Step 1 - apply lab credits if you have any (otherwise go to step 2)
-
-
-***
-
-
-1.1. Navigate to the account link at the top right of your window.
-
-Select **Account**. 
-
-[[https://github.com/ravarada/AWSMLLabs/blob/master/images/navigate-account.png]]
+## Step 1 - Set up your Sagemaker Jupyter Notebook instance
 
 
 ***
 
 
-1.2. Then navigate down to **Credits** and enter in the coupon.
-
-[[https://github.com/ravarada/AWSMLLabs/blob/master/images/apply-credits.png]]
-
-***
-
-## Step 2 - Set up your Sagemaker Jupyter Notebook instance
+1.1. In the AWS console, navigate to Sagemaker. 
 
 
 ***
 
-
-2.1. In the AWS console, navigate to Sagemaker. 
-
-
-***
-
-2.2. Make sure that your region in the top-right corner is "US East (N. Virginia)"
+1.2. Make sure that your region in the top-right corner is "US East (N. Virginia)"
 
 
 ***
 
 
-2.3. Then select, **Notebook** | **Notebook Instances**. 
+1.3. Then select, **Notebook** | **Notebook Instances**. 
 
 [[https://github.com/ravarada/AWSMLLabs/blob/master/images/notebook-instances-select.png]]
 
 ***
 
-2.4. Click the **Create Notebook instance** button.
+1.4. Click the **Create Notebook instance** button.
 
 [[https://github.com/ravarada/AWSMLLabs/blob/master/images/create-notebook-istance1.png]]
 
 
 ***
 
-2.5. Fill in details around the notebook instance. Use defaults unless stated otherwise.
+1.5. Fill in details around the notebook instance. Use defaults unless stated otherwise.
 
 * **Notebook instance name:** aimlbootcamp
 * **Notebook instance type:** any **xlarge** instance type
@@ -73,13 +50,13 @@ Select **Account**.
 
 ***
 
-2.6. **Select the creation of a new IAM role**. Give it access to all S3 buckets.
+1.6. **Select the creation of a new IAM role**. Give it access to all S3 buckets.
 
 [[https://github.com/ravarada/AWSMLLabs/blob/master/images/create-new-iam-role-when-creating-nb-instance.png]]
 
 ***
 
-2.7. When you get to the Git section, choose the following.
+1.7. When you get to the Git section, choose the following.
 
 Git repositories:
 * Choose "Clone a public Git repository to this notebook only"
@@ -89,51 +66,51 @@ Git repositories:
 
 ***
 
-2.8. Click **Create Notebook Instance**
+1.8. Click **Create Notebook Instance**
   
 The instance will take about five minutes to start up. In the mean time, proceed to the next step.
 
 ***
 
-## Step 3 - Give the Sagemaker instance IAM permissions to invoke with other AWS services
+## Step 2 - Give the Sagemaker instance IAM permissions to invoke with other AWS services
 
 ***
 
-3.1. For the notebook instance you just created in the previous step, click on the hyperlink with the name of the instance to open up the instance detail panel. Even if the notebook instance is still launching, you can continue with this section as it involves setting IAM roles for upcoming labs.
+2.1. For the notebook instance you just created in the previous step, click on the hyperlink with the name of the instance to open up the instance detail panel. Even if the notebook instance is still launching, you can continue with this section as it involves setting IAM roles for upcoming labs.
 
 [[https://github.com/ravarada/AWSMLLabs/blob/master/images/navigate-created-notebook-instance.png]]
 
 ***
 
-3.2. Now scroll down until you see the section **"Permissions and encryption"**. 
+2.2. Now scroll down until you see the section **"Permissions and encryption"**. 
 
 [[https://github.com/ravarada/AWSMLLabs/blob/master/images/click-sagemaker-role.png]]
 
 ***
 
-3.3. Where you see "IAM role ARN", click on the hyperlink, which will open up IAM.  
+2.3. Where you see "IAM role ARN", click on the hyperlink, which will open up IAM.  
 
 [[https://github.com/ravarada/AWSMLLabs/blob/master/images/iam-viewing-sagemaker-role.png]]
 
 ***
 
-3.4. Select the option to **"Add inline policy"**.
+2.4. Select the option to **"Add inline policy"**.
 
 ***
 
-3.5. Where it shows the tabs "Visual Editor" and "JSON", click on **"JSON"**. 
+2.5. Where it shows the tabs "Visual Editor" and "JSON", click on **"JSON"**. 
 
 [[https://github.com/ravarada/AWSMLLabs/blob/master/images/iam-create-policy.png]]
 
 ***
 
-3.6. Then copy the Json that is in the location (it is easier to open in a separate window).
+2.6. Then copy the Json that is in the location (it is easier to open in a separate window).
 
 [iam-policy.json](https://github.com/ravarada/AWSMLLabs/blob/master/setup/iam-policy.json)
 
 ***
 
-3.7. No copy the copied json in the IAM policy section.
+2.7. No copy the copied json in the IAM policy section.
 
 
 [[https://github.com/ravarada/AWSMLLabs/blob/master/images/json-edit.png]]
@@ -144,15 +121,15 @@ This is what it looks like after pasting.
 
 ***
 
-3.8. Click continue/review policy.
+2.8. Click continue/review policy.
 
 ***
 
-3.9. Give it a name like aimlbootcamppolicyforsagemaker
+2.9. Give it a name like aimlbootcamppolicyforsagemaker
 
 ***
 
-3.10. Step through all the steps. You should have something that looks like this.
+2.10. Step through all the steps. You should have something that looks like this.
 
 [[https://github.com/ravarada/AWSMLLabs/blob/master/images/iam-policy-done.png]]
 
@@ -160,9 +137,9 @@ Your setup is now done.  You can now access the Jupyter (if your in stance is up
 
 ***
 
-## Step 4 - Access your JupyterLab environment.
+## Step 3 - Access your JupyterLab environment.
 
-4.1. Log into JupyterLab.
+3.1. Log into JupyterLab.
 
 Locate your notebook instance. Wait until it is in service. Once it is in service, click the link "**Open JupyterLab**".
 
@@ -172,7 +149,7 @@ Locate your notebook instance. Wait until it is in service. Once it is in servic
 
 ***
 
-4.2. You will now see a folder structure that align with the Github sample structure. In here you will have Jupyter notebooks that you can use for labs and sample code.
+3.2. You will now see a folder structure that align with the Github sample structure. In here you will have Jupyter notebooks that you can use for labs and sample code.
 
 ![Jupyter environment](https://github.com/ravarada/AWSMLLabs/blob/master/images/Jupyterlab1.png)
 
@@ -180,7 +157,7 @@ For our labs we will be running Python 3. If prompted, you can select any of the
 
 ***
 
-4.3 (Optional): Navigate to a sample notebook. 
+3.3 (Optional): Navigate to a sample notebook. 
 
 
 You can use this one as a sample: AWSMLLabs/deep-neuralnet-introduction/basic-deep-neural-net-pima-diabetes-prediction.ipynb
